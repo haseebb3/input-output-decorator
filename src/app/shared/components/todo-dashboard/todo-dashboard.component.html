@@ -1,0 +1,12 @@
+<h1 class="bg-info text-center p-3">Todo with input/output decorator @@@ :)</h1>
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-4">
+            <app-todo-form (newTodoObj)="onTodoAdd($event)"> </app-todo-form>
+        </div>
+        <div class="col-md-8">
+            <app-todo-list (deleteId)="onDelete($event)" [todos]="todoArr"></app-todo-list>
+        </div>
+    </div>
+</div>
