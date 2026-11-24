@@ -11,7 +11,7 @@ export class NotificationService {
   ) { }
 
   successMessage(msg : string) : void{
-    this.snackBar.open(msg, "Close", {
+    this.snackBar.open(msg, "OK", {
         verticalPosition : "top",
         horizontalPosition : "left",
         duration : 3000

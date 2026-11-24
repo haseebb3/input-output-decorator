@@ -9,7 +9,9 @@ import { MaterialModule } from './module/module';
 import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 import {FormsModule} from '@angular/forms';
 
-import {MatSnackBarModule} from "@angular/material/snack-bar"
+import {MatSnackBarModule} from "@angular/material/snack-bar";
+import { MobileDashboardComponent } from './shared/components/mobile-dashboard/mobile-dashboard.component';
+import { MobileCardComponent } from './shared/components/mobile-card/mobile-card.component'
 
 
 @NgModule({
@@ -17,7 +19,9 @@ import {MatSnackBarModule} from "@angular/material/snack-bar"
     AppComponent,
     TodoDashboardComponent,
     TodoFormComponent,
-    TodoListComponent
+    TodoListComponent,
+    MobileDashboardComponent,
+    MobileCardComponent
   ],
   imports: [
       BrowserModule,

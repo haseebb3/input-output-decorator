@@ -1,0 +1,58 @@
+<div class="container">
+    <div class="row rowContainer">
+        <ng-container *ngFor="let m of mobileArr">
+            <div class="card col-12 mb-3 singleCard">
+                <div class="card-body">
+                    <div class="row">
+                        <div class="col-md-3 pr-0">
+                            <img id="iImage"
+                                [src]="m.image || 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuINnTuNpo1GYBMvVhFRDBJlbzmGktStpOD8zyqab7Jw&s=10'"
+                                [title]="m.brand+ ' ' + m.model">
+                        </div>
+
+                        <div class="col-md-6 pl-0">
+                            <h1 class="text-primary mb-0">{{m.brand}} {{m.model}} <span class="badge ml-3" [ngClass]="{
+                                        'badge-success' : m.rating > 4,
+                                        'badge-warning' : m.rating >=2 && m.rating <=4,
+                                        'badge-danger' : m.rating <=2
+                                    }">{{m.rating}}
+                                    &#9733;
+                                </span></h1>
+
+                            <p>{{m.description}},Lorem ipsum dolor sit amet, consectetur adipisicing elit. Natus quidem,
+                                sapiente cum quasi minima quam cumque atque ea dolore laboriosam, provident eius, itaque
+                                inventore omnis sed quod rem vel? Exercitationem?.</p>
+                            <h3 class="text-primary mb-0 text-decoration-underline">Specifications :</h3>
+                            <ul class="list-group list-group-horizontal">
+                                <li class="list-group-item" *ngFor="let spec of m.features">
+                                    <p>
+                                        {{spec}}</p>
+
+                                </li>
+                            </ul>
+
+                        </div>
+
+                        <div class="col-md-3 d-flex flex-column justify-content-between">
+                            <div>
+                                <h3 class="mt-3 mb-0 ml-4"><strong>{{m.price | currency:"INR"}} </strong><span
+                                        class="text-info ml-2">20% Off</span></h3>
+                                
+                                    <h3 class="ml-4"><s>{{m.price + m.price*0.2 | currency:"INR" }}</s></h3>
+                               
+                            </div>
+                            <section>
+                                <img style="width: 100%; margin-bottom: 20px; height: 120px; object-fit: cover;" src="https://ik.imagekit.io/logoipsum/slider-advertise.png" alt="Advertisement">
+                            </section>
+
+                            <button mat-raised-button class="w-100" color="warn">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </ng-container>
+
+
+    </div>
+</div>
