@@ -1,6 +1,6 @@
 <div class="card">
-    <div class="card-header bg-info text-center">
-        <h1>Add Todo</h1>
+    <div class="card-header bg-info text-center text-white">
+        <h1>{{isInEditMode ? "Update Todo" : "Add Todo"}}</h1>
     </div>
     <div class="card-body">
         <form #todoForm="ngForm" (ngSubmit)="onTodoAdd()">
@@ -17,8 +17,8 @@
                 </select>
             </div>
 
-            <button mat-raised-button color="primary" class="w-100" >Add Todo</button>
-            <!-- <button  mat-raised-button color="primary" class="w-100">Update Todo</button> -->
+            <button *ngIf="!isInEditMode" mat-raised-button color="primary" class="w-100" >Add Todo</button>
+            <button type="button" *ngIf="isInEditMode" (click)="onUpdate()" mat-raised-button color="primary" class="w-100">Update Todo</button>
         </form>
     </div>
 </div>

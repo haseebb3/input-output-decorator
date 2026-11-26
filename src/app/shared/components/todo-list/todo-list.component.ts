@@ -23,8 +23,6 @@ export class TodoListComponent implements OnInit {
   @Input() todos : Todo[] = [];
 
   onEdit(editObj : Todo) : void{
-    return this.snackBar.successMessage(`Edit and update are pending plz visit tomorrow :)`)
-
     this.editObj.emit({...editObj});
   }
   onDelete(id : string) : void{
