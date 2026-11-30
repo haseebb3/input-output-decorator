@@ -24,9 +24,9 @@ export class TodoFormComponent implements OnInit, OnChanges {
 
   ngOnChanges(changes: SimpleChanges): void {
     const editObj: Todo = changes['getEditObj'].currentValue
-    if (editObj) {
-      this.todoForm.form.patchValue(editObj);
+    if (!!editObj) {
       this.isInEditMode = true
+      this.todoForm.form.patchValue(editObj);
     }
   }
 

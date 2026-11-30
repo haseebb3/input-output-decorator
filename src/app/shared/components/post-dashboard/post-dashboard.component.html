@@ -1,0 +1,20 @@
+<h1 class="bg-info text-white text-center p-3">Post Crud with I/O decorator and mat dialogue</h1>
+
+<div class="container mt-5 mb-4">
+    <div class="row mb-4">
+        <div class="col-md-6 offset-md-3">
+            <app-post-form
+            [editObj]="editObj"
+            (updatedObj)="onUpdate($event)"
+            (emitNewPost)="onPostAdd($event)"></app-post-form>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-3 mb-3" *ngFor="let p of postArr; trackBy : trackById">
+            <app-post-card
+            (emitEditObj)="onEdit($event)"
+            (emitDeleteId)="onDelete($event)" [cardObj]="p"></app-post-card>
+        </div>
+    </div>
+</div>

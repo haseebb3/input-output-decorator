@@ -1,0 +1,20 @@
+<mat-card class="h-100 postCard">
+    <div>
+        <mat-card-title>{{cardObj.title}}</mat-card-title>
+        <mat-card-content>
+            <h2 class="text-primary">Author : {{cardObj.author}}</h2>
+            {{cardObj.content}}
+        </mat-card-content>
+    </div>
+    <div >
+        <mat-divider></mat-divider>
+        <mat-card-actions class="d-flex justify-content-between cardActions">
+            <button mat-mini-fab color="primary" (click)="onEdit(cardObj)">
+                <mat-icon>edit</mat-icon>
+            </button>
+            <button mat-mini-fab color="accent" (click)="onDelete(cardObj.id)">
+                <mat-icon>delete</mat-icon>
+            </button>
+        </mat-card-actions>
+    </div>
+</mat-card>

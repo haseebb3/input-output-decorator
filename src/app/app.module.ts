@@ -11,7 +11,19 @@ import {FormsModule} from '@angular/forms';
 
 import {MatSnackBarModule} from "@angular/material/snack-bar";
 import { MobileDashboardComponent } from './shared/components/mobile-dashboard/mobile-dashboard.component';
-import { MobileCardComponent } from './shared/components/mobile-card/mobile-card.component'
+import { MobileCardComponent } from './shared/components/mobile-card/mobile-card.component';
+import { StudentsDashboardComponent } from './shared/components/students-dashboard/students-dashboard.component';
+import { StudentFormComponent } from './shared/components/student-form/student-form.component';
+import { StudentTableComponent } from './shared/components/student-table/student-table.component';
+import { DialogueBoxComponent } from './shared/components/dialogue-box/dialogue-box.component';
+import {MatDialogModule} from "@angular/material/dialog";
+import { PostDashboardComponent } from './shared/components/post-dashboard/post-dashboard.component';
+import { PostCardComponent } from './shared/components/post-card/post-card.component';
+import { PostFormComponent } from './shared/components/post-form/post-form.component';
+
+import {MatCardModule} from "@angular/material/card";
+import {MatDividerModule} from "@angular/material/divider";
+import { PostDeleteDialogueComponent } from './shared/components/post-delete-dialogue/post-delete-dialogue.component'
 
 
 @NgModule({
@@ -21,14 +33,25 @@ import { MobileCardComponent } from './shared/components/mobile-card/mobile-card
     TodoFormComponent,
     TodoListComponent,
     MobileDashboardComponent,
-    MobileCardComponent
+    MobileCardComponent,
+    StudentsDashboardComponent,
+    StudentFormComponent,
+    StudentTableComponent,
+    DialogueBoxComponent,
+    PostDashboardComponent,
+    PostCardComponent,
+    PostFormComponent,
+    PostDeleteDialogueComponent
   ],
   imports: [
       BrowserModule,
       MaterialModule,
       BrowserAnimationsModule,
       FormsModule,
-      MatSnackBarModule
+      MatSnackBarModule,
+      MatDialogModule,
+      MatCardModule,
+      MatDividerModule
     ],
     providers: [],
     bootstrap: [AppComponent]
